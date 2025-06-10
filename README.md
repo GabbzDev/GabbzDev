@@ -33,11 +33,4 @@
   <img src = "https://img.shields.io/badge/adobe%20photoshop-000000.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white" alt = "photoshop" />
   <img src = "https://img.shields.io/badge/figma-000000.svg?style=for-the-badge&logo=figma&logoColor=white" alt = "figma" />
   <img src = "https://img.shields.io/badge/blender-000000.svg?style=for-the-badge&logo=blender&logoColor=white" alt = "blender />
-
-
-  
-<div align = "left">
-  <a href="https://soundcloud.com/ik1gai">SoundCloud</a>
-</div>
-
 ------
