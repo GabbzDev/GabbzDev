@@ -5,7 +5,7 @@
 
  **/ ABOUT ME /**
   
-- ⭐ currently working on **GameDev** and **WebSites**
+- ⭐ currently working on **Hacking Systems** and **WebSites**
 - 🔐 mostly working on **private repositories**
 - 👾 a **student** working his way around things
   
