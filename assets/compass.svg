@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 22" width="420" height="22" fill="none">
+  <style>
+    .needle { transform-origin: 210px 11px; transform: rotate(38deg); animation: drift 9s ease-in-out infinite; }
+    @keyframes drift {
+      0%, 100% { transform: rotate(38deg); }
+      18% { transform: rotate(11deg); }
+      31% { transform: rotate(24deg); }
+      47% { transform: rotate(7deg); }
+      70% { transform: rotate(71deg); }
+      84% { transform: rotate(52deg); }
+    }
+    @media (prefers-reduced-motion: reduce) { .needle { animation: none; } }
+  </style>
+  <g stroke="#8B949E" stroke-width="1.2">
+    <path d="M0 11H188M232 11H420" opacity=".35"/>
+    <circle cx="210" cy="11" r="10"/>
+    <path d="M210 1V3.4M220 11H217.6M210 21V18.6M200 11H202.4"/>
+  </g>
+  <g class="needle">
+    <polygon points="210,3.6 212,11 208,11" fill="#C85A32"/>
+    <polygon points="210,18.4 212,11 208,11" fill="#8B949E"/>
+  </g>
+</svg>
