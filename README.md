@@ -54,8 +54,8 @@
     <td colspan="2" align="center">
       <img src="./assets/compass.svg" width="420" height="22" align="top" alt="" /><br />
       <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=GabbzDev&background=00000000&hide_border=true&stroke=D0D7DE&ring=C85A32&fire=C85A32&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=59636E&sideLabels=59636E&dates=59636E&disable_animations=true&v=2" />
-        <img src="https://streak-stats.demolab.com/?user=GabbzDev&background=00000000&hide_border=true&stroke=30363D&ring=C85A32&fire=C85A32&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B949E&sideLabels=8B949E&dates=8B949E&disable_animations=true&v=2" width="420" alt="GitHub streak" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light.svg" />
+        <img src="./assets/streak-dark.svg" width="420" alt="GitHub streak" />
       </picture>
     </td>
   </tr>

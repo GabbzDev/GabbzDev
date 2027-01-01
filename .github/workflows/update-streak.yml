@@ -1,0 +1,35 @@
+name: Update Streak Stats
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # Todo dia às 03:00 (BRT) / 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-streak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Baixar SVGs atualizados
+        run: |
+          mkdir -p assets
+          TS=$(date +%s)
+          BASE="https://streak-stats.demolab.com/?user=GabbzDev&background=00000000&hide_border=true&ring=C85A32&fire=C85A32&disable_animations=true&t=${TS}"
+
+          curl -fsSL "${BASE}&stroke=D0D7DE&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=59636E&sideLabels=59636E&dates=59636E" -o assets/streak-light.tmp.svg
+          curl -fsSL "${BASE}&stroke=30363D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B949E&sideLabels=8B949E&dates=8B949E" -o assets/streak-dark.tmp.svg
+
+          grep -q "<svg" assets/streak-light.tmp.svg && mv assets/streak-light.tmp.svg assets/streak-light.svg
+          grep -q "<svg" assets/streak-dark.tmp.svg && mv assets/streak-dark.tmp.svg assets/streak-dark.svg
+          rm -f assets/*.tmp.svg
+
+      - name: Commitar se houver alteração
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/streak-light.svg assets/streak-dark.svg
+          git diff --cached --quiet || (git commit -m "chore: update streak stats" && git push)
